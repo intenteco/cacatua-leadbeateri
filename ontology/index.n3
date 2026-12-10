@@ -1,0 +1,6 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+<https://ecopunk.org/entity/taxa/cacatua-leadbeateri> a eco:PsittacineSpecimen ;
+    dct:title "Cacatua leadbeateri (Major Mitchell's Cockatoo)" ;
+    eco:primaryTaxon <https://ecopunk.org/entity/taxa/cacatua-leadbeateri#taxon> .

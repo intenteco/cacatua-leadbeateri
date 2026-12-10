@@ -1,0 +1,30 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix twin: <https://ecopunk.org/ontology/twin#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/cacatua-leadbeateri> a eco:PsittacineSpecimen ;
+    dct:title "Cacatua leadbeateri (Major Mitchell's Cockatoo)" ;
+    dwc:scientificName "Cacatua leadbeateri" ;
+    dwc:vernacularName "Major Mitchell's cockatoo" ;
+    dwc:order "Psittaciformes" ;
+    dwc:family "Cacatuidae" ;
+    eco:bodyPlan "psittacine" ;
+    eco:bodyLengthM "0.39"^^xsd:decimal ;
+    eco:wingspanM "0.81"^^xsd:decimal ;
+    eco:adultMassKg "0.4"^^xsd:decimal ;
+    eco:groundContact "zygodactyl_toe_y_0" ;
+    eco:nonViolent true ;
+    eco:crestStyle "banded" ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/cacatua-leadbeateri#socket_perch> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/cacatua-leadbeateri#socket_beak> ;
+    twin:hasFamilyManifest <https://ecopunk.org/entity/taxa/cacatua-leadbeateri#twin-family> .
+
+<https://ecopunk.org/entity/taxa/cacatua-leadbeateri#twin-family> a twin:TwinFamilyManifest ;
+    twin:primaryPhenotype "adult" ;
+    twin:dimorphic false ;
+    twin:sexMorph <https://ecopunk.org/entity/taxa/cacatua-leadbeateri#sex-male> , <https://ecopunk.org/entity/taxa/cacatua-leadbeateri#sex-female> .
+
+<https://ecopunk.org/entity/taxa/cacatua-leadbeateri#sex-male> a twin:SexMorph ; twin:sex "male" ; twin:note "Pale pink and white body with a scarlet-and-yellow banded crest." .
+<https://ecopunk.org/entity/taxa/cacatua-leadbeateri#sex-female> a twin:SexMorph ; twin:sex "female" ; twin:note "Same banded crest; the bill is sometimes slightly narrower." .
