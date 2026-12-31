@@ -1,7 +1,7 @@
 {
   "schema_version": "yaml-ld-q42/v2",
   "asset_schema": "hmc-asset-schema/v2",
-  "@id": "https://ecopunk.org/entity/taxa/cacatua-leadbeateri",
+  "@id": "https://ns.civics.au/ecopunk/entity/taxa/cacatua-leadbeateri",
   "slug": "cacatua-leadbeateri",
   "title": "Cacatua leadbeateri (Major Mitchell's Cockatoo)",
   "source_repo": "eco-intent",

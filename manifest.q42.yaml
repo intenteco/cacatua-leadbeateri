@@ -1,5 +1,5 @@
 schema: "yaml-ld-q42/v2"
-"@id": "https://ecopunk.org/entity/taxa/cacatua-leadbeateri"
+"@id": "https://ns.civics.au/ecopunk/entity/taxa/cacatua-leadbeateri"
 "@type": "HypermediaAssetManifest"
 name: "cacatua-leadbeateri"
 slug: "cacatua-leadbeateri"
@@ -45,3 +45,18 @@ maturity_tier: "M0"
 provenance:
   was_derived_from: "urn:sha256:cd64f02dc343181c29ae8cfb5e86050332443368db63ce5e6d9321e568048e8a"
   pre_upgrade_sha256: "cd64f02dc343181c29ae8cfb5e86050332443368db63ce5e6d9321e568048e8a"
+
+spatial_boundaries:
+  aabb_min_m: [-0.0345, 0.0, -0.1955]
+  aabb_max_m: [0.0345, 0.3101, 0.1803]
+  coordinate_frame: "right_handed_y_up_meters"
+
+multi_scale_layers:
+  - "L0Continuum"
+  - "L1RigidArticulatedPgaXpbd"
+  - "L2SoftBodyFluid"
+  - "L3MolecularChemical"
+  - "L4CellularBiological"
+  - "L5EcologicalGeomorphic"
+  - "L6QuantumPhysics"
+human_review_status: "PENDING_HUMAN_REVIEW"

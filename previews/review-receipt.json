@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 232192,
-    "path": "\\\\?\\C:\\github\\eco-intent\\cacatua-leadbeateri\\dist\\cacatua-leadbeateri.10d",
+    "path": "\\/?/<workspace>/eco-intent/cacatua-leadbeateri/dist/cacatua-leadbeateri.10d",
     "sha256": "6ad13c348c7042558caf711afb0e4fa5da28dbfbfc85f17b471a0f2db1408bc4"
   },
   "textures": {
