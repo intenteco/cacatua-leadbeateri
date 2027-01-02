@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 2179968,
-    "path": "\\\\?\\C:\\github\\eco-intent\\cacatua-leadbeateri\\dist\\cacatua-leadbeateri-pbr.10d",
+    "path": "cacatua-leadbeateri/dist/cacatua-leadbeateri-pbr.10d",
     "sha256": "3dcc8ef5d7a2cc62cfefb0c887a946261712a47a8c97afc22fa893d34873504c"
   },
   "textures": {
     "asset_key": "outputs/cacatua-leadbeateri-pbr.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\eco-intent\\cacatua-leadbeateri\\dist\\cacatua-leadbeateri.hmc",
+    "hmc_path": "cacatua-leadbeateri/dist/cacatua-leadbeateri.hmc",
     "hmc_sha256": "cd25eeaf269a5faad4424c24607af2698240eb56e233a6e9f38efbdfbb340e70",
     "requested": 0,
     "resident": 0
